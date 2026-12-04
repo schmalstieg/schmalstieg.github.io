@@ -20,6 +20,8 @@ author_profile: true
 	    {% if i.issue %}num. {{i.issue}},{% endif%}
 	  {% elsif i.ENTRYTYPE=="book" %}
 	    <i>{{i.publisher}}</i>, 
+	  {% elsif i.ENTRYTYPE=="misc" %}
+	    <img src="/images/arxiv.png" width=20>&nbsp;<a href="https://arxiv.org/abs/{{i.eprint}}">arxiv {{i.eprint}}</a>
 	  {% endif %}
       {% if i.page %}pages {{i.page}},{% endif %}
 	  {{ i.month }} {{ i.year }}{% if i.note %}, {{i.note}}{% endif %}.
@@ -47,33 +49,42 @@ author_profile: true
       <div id="bibtex">
 	  <table><tr><td>
       <pre style="white-space: pre-line; word-wrap: break-word;">
-	    {% if i.ENTRYTYPE=="inproceedings" %}@inproceedings{ {{i.ID}},
-            author={ {{ i.author | replace: ",", " and" }} },
-            title={ {{ i.title }} },
-            year={ {{ i.year }} },
-            month={ {{ i.month }} },
-	        booktitle={ {{i.booktitle}} },
-            pages={ {{i.page}} },
-			doi={ https://doi.org/{{i.doi}} },
+	    {% if i.ENTRYTYPE=="inproceedings" %}@inproceedings{% raw %}{{% endraw %}{{i.ID}},
+            &nbsp;&nbsp;author={% raw %}{{% endraw %}{{ i.author | replace: ",", " and" }}},
+            &nbsp;&nbsp;title={% raw %}{{% endraw %}{{ i.title }}},
+            &nbsp;&nbsp;year={% raw %}{{% endraw %}{{ i.year }}},
+            &nbsp;&nbsp;month={% raw %}{{% endraw %}{{ i.month }}},
+	        &nbsp;&nbsp;booktitle={% raw %}{{% endraw %}{{i.booktitle}}},{%if i.pages%}
+            &nbsp;&nbsp;pages={% raw %}{{% endraw %}{{i.page}}},{%endif%}
+			&nbsp;&nbsp;doi={% raw %}{{% endraw %}https://doi.org/{{i.doi}}},
 	      }
-        {% elsif i.ENTRYTYPE=="article" %}@article{ {{i.ID}},
-            author={ {{ i.author | replace: ",", " and" }} },
-            title={ {{ i.title }} },
-            journal={ {{i.journal}} }, 
-            year={ {{ i.year }} },
-            month={ {{ i.month }} },
-	        volume={ {{i.volume}} },
-	        number={ {{i.issue}} },
-            pages={ {{i.page}} },
-			doi={ https://doi.org/{{i.doi}} },
+        {% elsif i.ENTRYTYPE=="article" %}@article{% raw %}{{% endraw %}{{i.ID}},
+            &nbsp;&nbsp;author={% raw %}{{% endraw %}{{ i.author | replace: ",", " and" }}},
+            &nbsp;&nbsp;title={% raw %}{{% endraw %}{{ i.title }}},
+            &nbsp;&nbsp;journal={% raw %}{{% endraw %}{{i.journal}}}, 
+            &nbsp;&nbsp;year={% raw %}{{% endraw %}{{ i.year }}},{%if i.month %} 
+			&nbsp;&nbsp;month={% raw %}{{% endraw %}{{ i.month }}}, {%endif%}{%if i.volume%}
+	        &nbsp;&nbsp;volume={% raw %}{{% endraw %}{{i.volume}}},{%endif%}{%if i.issue%}
+	        &nbsp;&nbsp;number={% raw %}{{% endraw %}{{i.issue}}},{%endif%}{%if i.pages%}
+            &nbsp;&nbsp;pages={% raw %}{{% endraw %}{{i.pages}}},{%endif%}
+			&nbsp;&nbsp;doi={% raw %}{{% endraw %}https://doi.org/{{i.doi}}},
 	      }
-	    {% elsif i.ENTRYTYPE=="book" %}@book{ {{i.ID}},
-            author={ {{ i.author | replace: ",", " and" }} },
-            title={ {{ i.title }} },
-	        publisher={ {{i.publisher}} }, 
-            year={ {{ i.year }} },
+	    {% elsif i.ENTRYTYPE=="book" %}@book{% raw %}{{% endraw %}{{i.ID}},
+            &nbsp;&nbsp;author={% raw %}{{% endraw %}{{ i.author | replace: ",", " and" }}},
+            &nbsp;&nbsp;title={% raw %}{{% endraw %}{{ i.title }}},
+	        &nbsp;&nbsp;publisher={% raw %}{{% endraw %}{{i.publisher}}}, 
+            &nbsp;&nbsp;year={% raw %}{{% endraw %}{{ i.year }}},
 	      }
-        {% endif %}</pre>
+	    {% elsif i.ENTRYTYPE=="misc" %}@misc{% raw %}{{% endraw %}{{i.ID}},
+            &nbsp;&nbsp;author={% raw %}{{% endraw %}{{ i.author | replace: ",", " and" }}},
+            &nbsp;&nbsp;title={% raw %}{{% endraw %}{{ i.title }}},
+	        &nbsp;&nbsp;eprint={% raw %}{{% endraw %}{{i.eprint}}}, 
+			&nbsp;&nbsp;archivePrefix={arXiv},
+			&nbsp;&nbsp;url={https://arxiv.org/abs/{{i.eprint}}},
+            &nbsp;&nbsp;year={% raw %}{{% endraw %}{{ i.year }}},
+            &nbsp;&nbsp;year={% raw %}{{% endraw %}{{ i.month }}},
+	      }        
+		{% endif %}</pre>
 	  </td></tr></table>
 	  </div>
 	  <!--<button onclick="copyBibToClipboard()">Copy Bibtex</button>-->

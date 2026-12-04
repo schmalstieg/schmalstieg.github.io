@@ -29,7 +29,9 @@ author_profile: true
 	  {% if i.issue %}num. {{i.issue}},{% endif%}
 	{% elsif i.ENTRYTYPE=="book" %}
 	  <i>{{i.publisher}}</i>, 
-	{% endif %}
+	{% elsif i.ENTRYTYPE=="misc" %}
+	  <i>arXiv {{i.eprint}}</i>, 
+	{% endif %}	
     {% if i.page %}pages {{i.page}},{% endif %}
 	{{ i.month }} {{ i.year }}{% if i.note %}, {{i.note}}{% endif %}.
   [&nbsp;

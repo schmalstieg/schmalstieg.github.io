@@ -186,13 +186,13 @@ author_profile: true
 - 2025: Dr. Bernhard Kerbl, professor at University of Copenhagen, Denmark
 - 2020: Dr. Manuela Waldner, professor at Vienna University of
   Technology, Austria
-- 2019: Dr. Eduardo Veas, professor at TU Graz,
+- 2019: Dr. Eduardo Veas, professor at Graz University of
+  Technology,
   Austria
-- 2017: Dr. Denis Kalkofen, professor at TU Graz, Austria
-- 2016: Dr. Jens Grubert, professor at University of Applied Sciences
-  Coburg, Germany
-- 2016: Dr. Ernst Kruijff, professor at University of Applied Sciences
-  Bonn-Rhein-Sieg, Germany
+- 2017: Dr. Denis Kalkofen, professor at Graz University of
+  Technology, Austria
+- 2016: Dr. Jens Grubert, professor at Coburg University, Germany
+- 2016: Dr. Ernst Kruijff, professor at University Bonn-Rhein-Sieg, Germany
 - 2015: Dr. Markus Steinberger, junior group leader, Max Planck
   Institute for Informatics, Saarbruecken, Germany
 - 2015: Dr. Bernhard Kainz, professor at University of Erlangen, Germany
@@ -200,8 +200,10 @@ author_profile: true
 - 2014: Dr. Tobias Langlotz, professor at University of Otago, NZ
 - 2012: Dr. Marc Streit, professor at Johannes Keppler University Linz,
   Austria
-- 2010: Dr. Hannes Kaufmann, professor at TU Wien, Austria
-- 2009: Dr. Gerhard Reitmayr, professor at TU Graz, Austria
+- 2010: Dr. Hannes Kaufmann, professor at Vienna University of
+  Technology, Austria
+- 2009: Dr. Gerhard Reitmayr, professor at Graz University of
+  Technology, Austria
 
 ## Research grants
 

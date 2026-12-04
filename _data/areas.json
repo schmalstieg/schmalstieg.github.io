@@ -3,9 +3,10 @@
     "heading" : "Semantic Scene Graphs",
 	"description" : "This research focuses interfaces for augmented reality that rely on semantic scene graphs and other techniques providec by AI agents. With the help of scene understanding, a semantic model of the user's physical environment is created and used to deliver situated visualization and guidance.",
 	"papers" : [
-	  {"id": "466", "title": "SnapPhysics: A Physics-Aware Scene Graph from a Single View for Interactive Mixed Reality Scenes" },
-	  {"id": "470", "title": "Think While You Map: Asynchronous Vision-Language Agents for Incremental 3D Scene Graphs" },
-	  {"id": "460", "title": "Semantic Scene Graphs for Creating a Localization-Ready Internet of Things" }
+	  {"id": "471", "title": "Vibe Coding Reality: Spatially Aware Augmented Reality" },
+	  {"id": "466", "title": "SnapPhysics: Physics-Aware Scene Graph for Interactive MR" },
+	  {"id": "470", "title": "Think While You Map: Incremental 3D Scene Graphs" },
+	  {"id": "460", "title": "LORIOT: Localization-Ready Internet of Things" }
 	]
   },{ 
     "heading" : "Real-time graphics",
@@ -22,7 +23,8 @@
     "heading" : "Situated visualizations",
 	"description" : "Situted visualization uses augmented reality displays to present information to a human user that is dynamically derived from the user's physical environment. It provides guidance, instructions and context in everyday situations. We investigate when, where and how to visualize such information, and what information to visualize.",
 	"papers" : [
-	  {"id": "467", "title": "Magnification Lenses for Small-Scale Augmented Reality Instructions" },
+	  {"id": "472", "title": "Situated Explainability in Augmented Reality" },	  
+	  {"id": "467", "title": "Magnification Lenses for Small-Scale AR Instructions" },
 	  {"id": "451", "title": "Situated Brushing and Linking in VR and AR" },
 	  {"id": "440", "title": "CECILIA: embedding visualizations in existing games" },
 	  {"id": "433", "title": "AR assembly guidance with error management" },
@@ -57,7 +59,7 @@
 	  {"id": "429", "title": "Subsurface infrastructure reconstruction" },
 	  {"id": "434", "title": "AuthXR: An immersive authoring system for industrial procedures" },
 	  {"id": "444", "title": "IntelliCap: Intelligent Guidance for Consistent View Sampling" },
-	  {"id": "408", "title": "Model-Free Authoring by Demonstration of Assembly Instructions" },
+	  {"id": "408", "title": "Model-Free Authoring by Demonstration of Assembly" },
 	  {"id": "330", "title": "Authoring of AR surface instructions" },
 	  {"id": "288", "title": "Technical documentation retargeting to AR" }
 	]
