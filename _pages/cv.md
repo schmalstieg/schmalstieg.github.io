@@ -182,20 +182,19 @@ author_profile: true
 
 ### PhD graduates appointed as academic faculty
 
+- 2026: Dr. Markus Tatzgern, professor at University of Warwick, UK
 - 2025: Dr. Bernhard Kerbl, professor at University of Copenhagen, Denmark
 - 2020: Dr. Manuela Waldner, professor at Vienna University of
   Technology, Austria
 - 2019: Dr. Eduardo Veas, professor at TU Graz,
   Austria
-- 2018: Dr. Markus Tatzgern, professor at Salzburg University of Applied
-  Sciences, Austria
 - 2017: Dr. Denis Kalkofen, professor at TU Graz, Austria
 - 2016: Dr. Jens Grubert, professor at University of Applied Sciences
   Coburg, Germany
 - 2016: Dr. Ernst Kruijff, professor at University of Applied Sciences
   Bonn-Rhein-Sieg, Germany
 - 2015: Dr. Markus Steinberger, junior group leader, Max Planck
-  Institute for Informatics, Saarbrcken, Germany
+  Institute for Informatics, Saarbruecken, Germany
 - 2015: Dr. Bernhard Kainz, professor at University of Erlangen, Germany
 - 2015: Dr. Alexander Lex, professor at University of Utah, USA
 - 2014: Dr. Tobias Langlotz, professor at University of Otago, NZ

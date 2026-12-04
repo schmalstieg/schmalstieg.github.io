@@ -1,6 +1,16 @@
 [
   {
     "year": "2026",
+    "month": "November 30",
+    "note": "Dagstuhl, Germany",
+    "howpublished": "Invited Talk, Dagstuhl Seminar on Immersive Analytics Meets Artificial Intelligence",
+    "title": "Semantic Scene Graphs Primer",
+    "author": "Dieter Schmalstieg",
+    "ENTRYTYPE": "misc",
+    "ID": "Talk_181"
+  },
+  {
+    "year": "2026",
     "month": "October 6",
     "note": "Bari, Italy",
     "howpublished": "Keynote, ISMAR Workshop on XR Solutions for Smart Production",
