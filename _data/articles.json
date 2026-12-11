@@ -368,7 +368,7 @@
     "title": "SpatialMouse - A Hybrid Pointing Device for Seamless Interaction Across 2D and 3D Spaces",
     "ENTRYTYPE": "inproceedings",
     "ID": "Schmalstieg_449",
-    
+    "doi": "10.1109/TVCG.2026.3683941",
   },
   {
     "url": "442",
@@ -436,6 +436,7 @@
     "title": "Revisiting Hybrid Input Devices for Immersive Analytics",
     "ENTRYTYPE": "inproceedings",
     "ID": "Schmalstieg_450",
+	"doi": "10.1109/HFIA68651.2025.00011"
     
   },
   {
